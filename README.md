@@ -1,4 +1,4 @@
-# Modern 2025 Portfolio
+# Modern 2025 Portfolio 🌍
 
 Excited to share my latest project: A personal portfolio website built using React, Tailwindcss, and Javascript's 3d rendering library, Three.JS. 
 
